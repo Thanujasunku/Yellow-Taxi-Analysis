@@ -120,9 +120,12 @@ Yellow-Taxi-Analysis/
 
 ## Dataset
 
-The dataset used in this project is available here:
+The dataset used for this Yellow Taxi Analysis project is available on Google Drive.
 
-[Download Yellow Taxi Dataset]((https://drive.google.com/file/d/1RYYbRHd2u2aNXD5FgJu8b7e9-kzxEy9M/view?usp=sharing))
+Download Yellow Taxi Dataset
+
+Format: Parquet (.parquet)
+File size: 56.4 MB
 
 ## 👩‍💻 Author
 
