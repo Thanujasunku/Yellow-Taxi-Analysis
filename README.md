@@ -118,6 +118,12 @@ Yellow-Taxi-Analysis/
 4. Update the dataset path in the notebook if necessary.
 5. Run the notebook cells to perform the analysis.
 
+## Dataset
+
+The dataset used in this project is available here:
+
+[Download Yellow Taxi Dataset]((https://drive.google.com/file/d/1RYYbRHd2u2aNXD5FgJu8b7e9-kzxEy9M/view?usp=sharing))
+
 ## 👩‍💻 Author
 
 **Thanuja Sunku**
